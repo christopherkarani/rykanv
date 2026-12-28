@@ -16,8 +16,6 @@ name: macos full
 #   - by hand (Actions > macos full > Run workflow, any branch), every job
 #     or the one named.
 on:
-  schedule:
-    - cron: "23 23 * * *"
   workflow_dispatch:
     inputs:
       only:

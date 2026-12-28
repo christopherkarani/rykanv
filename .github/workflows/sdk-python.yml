@@ -10,8 +10,6 @@ on:
       - "sdk/python/**"
       - ".gitignore"
       - ".github/workflows/sdk-python.yml"
-  schedule:
-    - cron: "41 5 * * 1"
 
 permissions:
   contents: read

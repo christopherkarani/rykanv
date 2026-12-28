@@ -58,9 +58,6 @@ on:
   push:
     branches: [main]
     paths: *paths
-  # Weekly, so a new kernel on the runners shows up without a PR touching this.
-  schedule:
-    - cron: "13 6 * * 1"
   workflow_dispatch:
 
 permissions:

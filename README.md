@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This is the first rv, written in Swift. It ended with version 0.3.3. rv goes on
+> at [christopherkarani/rv](https://github.com/christopherkarani/rv), written in
+> Rust. The history of this code is all here.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="Resources/rv-banner-dark.png">

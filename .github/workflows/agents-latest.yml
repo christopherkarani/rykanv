@@ -12,8 +12,6 @@ on:
       - Scripts/real-agents-proof.py
       - Scripts/stand_in_model.py
       - .github/workflows/agents-latest.yml
-  schedule:
-    - cron: "37 5 * * *"
   workflow_dispatch:
 
 permissions:

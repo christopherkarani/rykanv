@@ -8,8 +8,6 @@ on:
   pull_request:
     paths:
       - ".github/workflows/tsan.yml"
-  schedule:
-    - cron: "41 3 * * *"
   workflow_dispatch:
 
 permissions:

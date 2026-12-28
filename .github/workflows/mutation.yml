@@ -11,8 +11,6 @@ on:
     paths:
       - "Scripts/mutate.py"
       - ".github/workflows/mutation.yml"
-  schedule:
-    - cron: "23 2 * * *"
   workflow_dispatch:
     inputs:
       module:

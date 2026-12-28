@@ -5,8 +5,6 @@ name: warm-cache
 # package key only changes with Package.resolved. Entries expire after 7
 # days of disuse, so refresh weekly (or by hand after a cache purge).
 on:
-  schedule:
-    - cron: "17 6 * * 1"
   workflow_dispatch:
 
 permissions:
